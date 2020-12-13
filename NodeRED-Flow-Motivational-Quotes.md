@@ -8,8 +8,8 @@ This quote is then displayed on the NodeRED dashboard as well as sent to my phon
 3. Your _Group_ needs to be set in the _Dashboard Text Node_
 
 ## Modules you will need
-[node-red-contrib-telegrambot](https://flows.nodered.org/node/node-red-contrib-telegrambot)
-[node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard)
+* [node-red-contrib-telegrambot](https://flows.nodered.org/node/node-red-contrib-telegrambot)
+* [node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard)
 
 ## Flow
 ```javascript
